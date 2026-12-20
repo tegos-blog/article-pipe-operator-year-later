@@ -16,4 +16,4 @@ A year ago I benchmarked the PHP 8.5 pipe operator and called it 20-45% slower. 
 
 ## 📎 Read Full
 
-[PHP Pipe Operator, One Year Later: What PHP 8.6 Fixed](https://dev.to/tegos/PLACEHOLDER)
+[PHP Pipe Operator, One Year Later: What PHP 8.6 Fixed](https://dev.to/tegos/php-pipe-operator-one-year-later-what-php-86-fixed-2ki0)
